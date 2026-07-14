@@ -41,3 +41,19 @@ app-example
 # generated native folders
 /ios
 /android
+
+# Expo
+.expo/
+
+# Claude
+.claude/
+
+# History
+.history/
+
+# VSCode
+.vscode/
+
+
+# Cursor
+.cursor/
