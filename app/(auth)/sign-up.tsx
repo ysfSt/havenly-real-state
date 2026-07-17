@@ -110,7 +110,7 @@ export default function SignUp() {
         </TouchableOpacity>
         <View className="flex-row justify-center items-center gap-1">
           <Text className="text-gray-500 text-center">
-            Didn't receive the code?
+            Didn&apos;t receive the code?
           </Text>
           <Text
             className="text-blue-500 text-center"
