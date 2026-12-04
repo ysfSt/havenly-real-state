@@ -1,15 +1,35 @@
 import { properties } from "@/lib/properties";
 import { formatPrice } from "@/lib/utils";
-import { useLocalSearchParams } from "expo-router";
-import { Image, ScrollView, Text } from "react-native";
+import { Ionicons } from "@expo/vector-icons";
+import { useLocalSearchParams, useRouter } from "expo-router";
+import { Image, Pressable, ScrollView, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function PropertyDetails() {
+  const router = useRouter();
   const { id } = useLocalSearchParams<{ id: string }>();
   const property = properties.find((item) => item.id === id);
 
+  const goBack = () => {
+    if (router.canGoBack()) {
+      router.back();
+    } else {
+      router.replace("/(root)/(tabs)");
+    }
+  };
+
   return (
     <SafeAreaView className="flex-1 bg-white">
+      <View className="border-b border-gray-100 px-5">
+        <Pressable
+          accessibilityRole="button"
+          onPress={goBack}
+          className="min-h-12 flex-row items-center gap-2 self-start"
+        >
+          <Ionicons name="arrow-back" size={22} color="#1F2937" />
+          <Text className="font-semibold text-gray-800">Back</Text>
+        </Pressable>
+      </View>
       {property ? (
         <ScrollView contentContainerStyle={{ padding: 20, gap: 12 }}>
           {property.images[0] && (
