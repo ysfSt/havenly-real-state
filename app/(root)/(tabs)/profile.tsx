@@ -6,7 +6,7 @@ import {SafeAreaView} from "react-native-safe-area-context";
 
 export default function Profile() {
   const router = useRouter();
-  const {signOut} = useAuth();
+  const {isLoaded, isSignedIn, signOut} = useAuth();
 
   const handleSignOut = async () => {
     try {
@@ -22,12 +22,14 @@ export default function Profile() {
     <SafeAreaView className="bg-white p-4 flex-1">
       <View>
         <Text className="text-2xl">Profile page</Text>
-        <TouchableOpacity
-          onPress={handleSignOut}
-          className="bg-blue-500 p-2 rounded-md items-center justify-center py-4 mt-4"
-        >
-          <Text className="text-white">Sign out</Text>
-        </TouchableOpacity>
+        {isLoaded && (
+          <TouchableOpacity
+            onPress={isSignedIn ? handleSignOut : () => router.push("/sign-in")}
+            className="bg-blue-500 p-2 rounded-md items-center justify-center py-4 mt-4"
+          >
+            <Text className="text-white">{isSignedIn ? "Sign out" : "Sign in"}</Text>
+          </TouchableOpacity>
+        )}
       </View>
     </SafeAreaView>
   );

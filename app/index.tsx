@@ -1,12 +1,13 @@
 import {useAuth} from "@clerk/expo";
 import {Redirect} from "expo-router";
+import {skipSignIn} from "../lib/auth-config";
 
 export default function Index() {
   const {isSignedIn, isLoaded} = useAuth();
 
-  if (!isLoaded) return null;
+  if (!skipSignIn && !isLoaded) return null;
 
-  if (isSignedIn) {
+  if (skipSignIn || isSignedIn) {
     return <Redirect href="/(root)/(tabs)" />;
   }
 
