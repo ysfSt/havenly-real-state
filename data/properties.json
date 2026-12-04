@@ -1,0 +1,402 @@
+[
+  {
+    "id": "garden-studio",
+    "title": "Garden Studio",
+    "description": "Furnished studio with a private entrance and garden access.",
+    "price": 50,
+    "type": "studio",
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "area_sqft": 310,
+    "address": "12 Demo Garden Lane",
+    "city": "Portland",
+    "latitude": 45.5152,
+    "longitude": -122.6784,
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": true,
+    "is_sold": false,
+    "created_at": "2026-12-04T12:00:00Z"
+  },
+  {
+    "id": "city-apartment",
+    "title": "City Apartment",
+    "description": "Bright apartment with an open kitchen and space to work from home.",
+    "price": 145000,
+    "type": "apartment",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "area_sqft": 920,
+    "address": "24 Demo Market Street",
+    "city": "Austin",
+    "latitude": 30.2672,
+    "longitude": -97.7431,
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": true,
+    "is_sold": false,
+    "created_at": "2026-12-04T12:00:00Z"
+  },
+  {
+    "id": "maple-house",
+    "title": "Maple House",
+    "description": "Three-bedroom home with a covered entry and room for a backyard garden.",
+    "price": 289000,
+    "type": "house",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area_sqft": 1680,
+    "address": "36 Demo Maple Drive",
+    "city": "Raleigh",
+    "latitude": 35.7796,
+    "longitude": -78.6382,
+    "images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-12-03T12:00:00Z"
+  },
+  {
+    "id": "courtyard-villa",
+    "title": "Courtyard Villa",
+    "description": "Spacious villa with four bedrooms and a private outdoor entertaining area.",
+    "price": 475000,
+    "type": "villa",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area_sqft": 2550,
+    "address": "48 Demo Courtyard Way",
+    "city": "Phoenix",
+    "latitude": 33.4484,
+    "longitude": -112.074,
+    "images": [
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-12-03T12:00:00Z"
+  },
+  {
+    "id": "oak-house",
+    "title": "Oak House",
+    "description": "Compact single-family home with a sunny living room and a front porch.",
+    "price": 199000,
+    "type": "house",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "area_sqft": 1140,
+    "address": "60 Demo Oak Avenue",
+    "city": "Columbus",
+    "latitude": 39.9612,
+    "longitude": -82.9988,
+    "images": [
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": true,
+    "created_at": "2026-12-02T12:00:00Z"
+  },
+  {
+    "id": "river-studio",
+    "title": "Riverwalk Studio",
+    "description": "Compact furnished studio with a breakfast nook and a separate bath.",
+    "price": 125,
+    "type": "studio",
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "area_sqft": 350,
+    "address": "72 Demo Lane",
+    "city": "Pittsburgh",
+    "latitude": 40.4406,
+    "longitude": -79.9959,
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-11-30T12:00:00Z"
+  },
+  {
+    "id": "brick-studio",
+    "title": "Brick Loft Studio",
+    "description": "Open-plan loft with exposed brick and tall windows.",
+    "price": 89000,
+    "type": "studio",
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "area_sqft": 510,
+    "address": "84 Demo Avenue",
+    "city": "Detroit",
+    "latitude": 42.3314,
+    "longitude": -83.0458,
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": true,
+    "is_sold": false,
+    "created_at": "2026-11-30T12:00:00Z"
+  },
+  {
+    "id": "union-studio",
+    "title": "Union Square Studio",
+    "description": "Efficient studio with built-in storage and a full-size kitchen.",
+    "price": 165000,
+    "type": "studio",
+    "bedrooms": 0,
+    "bathrooms": 1,
+    "area_sqft": 430,
+    "address": "96 Demo Drive",
+    "city": "Denver",
+    "latitude": 39.7392,
+    "longitude": -104.9903,
+    "images": [
+      "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "park-apartment",
+    "title": "Parkside Apartment",
+    "description": "One-bedroom apartment with a balcony and an open living area.",
+    "price": 119000,
+    "type": "apartment",
+    "bedrooms": 1,
+    "bathrooms": 1,
+    "area_sqft": 690,
+    "address": "108 Demo Way",
+    "city": "Kansas City",
+    "latitude": 39.0997,
+    "longitude": -94.5786,
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-11-29T12:00:00Z"
+  },
+  {
+    "id": "lake-apartment",
+    "title": "Lakeview Apartment",
+    "description": "Corner apartment with two full baths and room for a dining table.",
+    "price": 225000,
+    "type": "apartment",
+    "bedrooms": 2,
+    "bathrooms": 2,
+    "area_sqft": 1110,
+    "address": "120 Demo Lane",
+    "city": "Milwaukee",
+    "latitude": 43.0389,
+    "longitude": -87.9065,
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": true,
+    "is_sold": false,
+    "created_at": "2026-11-28T12:00:00Z"
+  },
+  {
+    "id": "market-apartment",
+    "title": "Market District Apartment",
+    "description": "Three-bedroom apartment with in-unit laundry and a walk-in pantry.",
+    "price": 315000,
+    "type": "apartment",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area_sqft": 1460,
+    "address": "132 Demo Avenue",
+    "city": "Minneapolis",
+    "latitude": 44.9778,
+    "longitude": -93.265,
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-11-28T12:00:00Z"
+  },
+  {
+    "id": "terrace-apartment",
+    "title": "Terrace Apartment",
+    "description": "Two-bedroom apartment with a shaded terrace and tile floors.",
+    "price": 184000,
+    "type": "apartment",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "area_sqft": 980,
+    "address": "144 Demo Drive",
+    "city": "Tucson",
+    "latitude": 32.2226,
+    "longitude": -110.9747,
+    "images": [
+      "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": true,
+    "created_at": "2026-11-27T12:00:00Z"
+  },
+  {
+    "id": "willow-house",
+    "title": "Willow Bungalow",
+    "description": "Single-level bungalow with hardwood floors and a covered porch.",
+    "price": 178000,
+    "type": "house",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "area_sqft": 1050,
+    "address": "156 Demo Way",
+    "city": "Louisville",
+    "latitude": 38.2527,
+    "longitude": -85.7585,
+    "images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-11-27T12:00:00Z"
+  },
+  {
+    "id": "cedar-house",
+    "title": "Cedar Lane House",
+    "description": "Three-bedroom house with an eat-in kitchen and a fenced yard.",
+    "price": 248000,
+    "type": "house",
+    "bedrooms": 3,
+    "bathrooms": 2,
+    "area_sqft": 1520,
+    "address": "168 Demo Lane",
+    "city": "Omaha",
+    "latitude": 41.2565,
+    "longitude": -95.9345,
+    "images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": true,
+    "is_sold": false,
+    "created_at": "2026-11-26T12:00:00Z"
+  },
+  {
+    "id": "birch-house",
+    "title": "Birch Point House",
+    "description": "Four-bedroom house with a finished basement and a two-car garage.",
+    "price": 329000,
+    "type": "house",
+    "bedrooms": 4,
+    "bathrooms": 2,
+    "area_sqft": 2050,
+    "address": "180 Demo Avenue",
+    "city": "Madison",
+    "latitude": 43.0731,
+    "longitude": -89.4012,
+    "images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-11-26T12:00:00Z"
+  },
+  {
+    "id": "pine-house",
+    "title": "Pine Hollow House",
+    "description": "Two-story house with a dedicated office and a covered patio.",
+    "price": 410000,
+    "type": "house",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area_sqft": 2340,
+    "address": "192 Demo Drive",
+    "city": "Boise",
+    "latitude": 43.615,
+    "longitude": -116.2023,
+    "images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-11-25T12:00:00Z"
+  },
+  {
+    "id": "elm-house",
+    "title": "Elm Street Cottage",
+    "description": "Two-bedroom cottage with a renovated kitchen and a small garden.",
+    "price": 154000,
+    "type": "house",
+    "bedrooms": 2,
+    "bathrooms": 1,
+    "area_sqft": 920,
+    "address": "204 Demo Way",
+    "city": "Cincinnati",
+    "latitude": 39.1031,
+    "longitude": -84.512,
+    "images": [
+      "https://images.unsplash.com/photo-1570129477492-45c003edd2be?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-11-25T12:00:00Z"
+  },
+  {
+    "id": "mesa-villa",
+    "title": "Mesa Villa",
+    "description": "Single-level villa with a courtyard and a full guest suite.",
+    "price": 545000,
+    "type": "villa",
+    "bedrooms": 4,
+    "bathrooms": 3,
+    "area_sqft": 2800,
+    "address": "216 Demo Lane",
+    "city": "Albuquerque",
+    "latitude": 35.0844,
+    "longitude": -106.6504,
+    "images": [
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": true,
+    "is_sold": false,
+    "created_at": "2026-11-24T12:00:00Z"
+  },
+  {
+    "id": "sierra-villa",
+    "title": "Sierra Villa",
+    "description": "Five-bedroom villa with two living areas and an outdoor kitchen.",
+    "price": 689000,
+    "type": "villa",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area_sqft": 3420,
+    "address": "228 Demo Avenue",
+    "city": "Las Vegas",
+    "latitude": 36.1699,
+    "longitude": -115.1398,
+    "images": [
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": true,
+    "created_at": "2026-11-24T12:00:00Z"
+  },
+  {
+    "id": "palm-villa",
+    "title": "Palm Grove Villa",
+    "description": "Spacious villa with a screened patio and a separate guest wing.",
+    "price": 795000,
+    "type": "villa",
+    "bedrooms": 5,
+    "bathrooms": 4,
+    "area_sqft": 3700,
+    "address": "240 Demo Drive",
+    "city": "Tampa",
+    "latitude": 27.9506,
+    "longitude": -82.4572,
+    "images": [
+      "https://images.unsplash.com/photo-1613977257363-707ba9348227?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "is_featured": false,
+    "is_sold": false,
+    "created_at": "2026-11-23T12:00:00Z"
+  }
+]
